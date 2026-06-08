@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mr-chazon-bot
+    env: python
+    buildCommand: ""
+    startCommand: python bot.py
